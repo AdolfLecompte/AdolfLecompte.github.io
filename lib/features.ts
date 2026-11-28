@@ -19,7 +19,7 @@ export const features: Feature[] = [
     points: ["Click launches, focuses or hides", "Right-click pins", "Lock, game mode or a command of your own"] },
   { id: "widgets", title: "Desktop widgets", shot: "/shots/12.webp",
     text: "Fifteen of them over the wallpaper.",
-    points: ["Clock, weather, music, lyrics, visualiser, battery…", "Drag by any part; right-click for shapes and sizes", "Arrange with SUPER + SHIFT + D"] },
+    points: ["Clock, weather, music, lyrics, visualiser, battery…", "Drag by any part, pull a corner to resize, right-click for shapes", "Arrange with SUPER + SHIFT + D"] },
   { id: "colour", title: "Dynamic colour", shot: "/shots/09.webp",
     text: "Pick a wallpaper and everything takes its palette.",
     points: ["Shell, terminal and prompt follow it", "Seven light palettes too", "Stills and video, a different one per screen"] },

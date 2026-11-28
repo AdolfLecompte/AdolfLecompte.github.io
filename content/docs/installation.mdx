@@ -72,9 +72,10 @@ supported yet: the services step uses `systemctl`.
 
 It ends with a count (installed · already there · failed), the command to
 retry whatever failed, the path of the full log (`~/.cache/ashen-install.log`),
-and asks you to **reboot** — this changed the login screen, enabled system
-services and added you to a group, and a logout shows none of that. The
-welcome card comes up by itself the first time the shell starts.
+and asks whether to **reboot** (y/N) — this changed the login screen, enabled
+system services and added you to a group, and a logout shows none of that.
+Answer no and it restarts the running shell instead, so an update shows at
+once. The welcome card comes up by itself the first time the shell starts.
 
 Running it again asks the same three questions with your last answers already
 chosen, and installs only what is missing.
